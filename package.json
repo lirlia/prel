@@ -7,7 +7,7 @@
         "prettier": "3.10.1"
     },
     "dependencies": {
-        "postgres": "^3.4.3",
+        "postgres": "^4.0.0",
         "uuid": "^14.0.0"
     }
 }
